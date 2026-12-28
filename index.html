@@ -737,16 +737,16 @@ footer {
   <div class="sidebar-panel" id="sidebar-panel-leagues" style="display:none">
     <div class="sidebar-section">
       <div class="sidebar-section-label">My Leagues</div>
-      <label class="sidebar-league sidebar-mine"><input type="checkbox" value="nfl" checked onchange="filterLeagues()"> NFL <span class="sidebar-count">9</span></label>
-<label class="sidebar-league sidebar-mine"><input type="checkbox" value="nba" checked onchange="filterLeagues()"> NBA <span class="sidebar-count">12</span></label>
+      <label class="sidebar-league sidebar-mine"><input type="checkbox" value="nfl" checked onchange="filterLeagues()"> NFL <span class="sidebar-count">1</span></label>
+<label class="sidebar-league sidebar-mine"><input type="checkbox" value="nba" checked onchange="filterLeagues()"> NBA <span class="sidebar-count">4</span></label>
 <label class="sidebar-league sidebar-mine"><input type="checkbox" value="mlb" checked onchange="filterLeagues()"> MLB</label>
 <label class="sidebar-league sidebar-mine"><input type="checkbox" value="nhl" checked onchange="filterLeagues()"> NHL <span class="sidebar-count">7</span></label>
 <label class="sidebar-league sidebar-mine"><input type="checkbox" value="wnba" checked onchange="filterLeagues()"> WNBA</label>
 <label class="sidebar-league sidebar-mine"><input type="checkbox" value="cfl" checked onchange="filterLeagues()"> CFL</label>
-<label class="sidebar-league sidebar-mine"><input type="checkbox" value="mens-college-basketball" checked onchange="filterLeagues()"> NCAAM <span class="sidebar-count">4</span></label>
-<label class="sidebar-league sidebar-mine"><input type="checkbox" value="college-football" checked onchange="filterLeagues()"> NCAAF</label>
+<label class="sidebar-league sidebar-mine"><input type="checkbox" value="mens-college-basketball" checked onchange="filterLeagues()"> NCAAM <span class="sidebar-count">5</span></label>
+<label class="sidebar-league sidebar-mine"><input type="checkbox" value="college-football" checked onchange="filterLeagues()"> NCAAF <span class="sidebar-count">2</span></label>
 <label class="sidebar-league sidebar-mine"><input type="checkbox" value="aut.1" checked onchange="filterLeagues()"> Austrian BL</label>
-<label class="sidebar-league sidebar-mine"><input type="checkbox" value="fifa.friendly" checked onchange="filterLeagues()"> Intl Friendly <span class="sidebar-count">1</span></label>
+<label class="sidebar-league sidebar-mine"><input type="checkbox" value="fifa.friendly" checked onchange="filterLeagues()"> Intl Friendly</label>
 <label class="sidebar-league sidebar-mine"><input type="checkbox" value="fifa.worldq.uefa" checked onchange="filterLeagues()"> WC Qual UEFA</label>
 <label class="sidebar-league sidebar-mine"><input type="checkbox" value="fifa.world" checked onchange="filterLeagues()"> World Cup</label>
 <label class="sidebar-league sidebar-mine"><input type="checkbox" value="uefa.euro" checked onchange="filterLeagues()"> Euros</label>
@@ -757,8 +757,8 @@ footer {
       <div class="sidebar-section-label">Other Leagues</div>
       <label class="sidebar-league"><input type="checkbox" value="mls"  onchange="filterLeagues()"> MLS</label>
 <label class="sidebar-league"><input type="checkbox" value="ufl"  onchange="filterLeagues()"> UFL</label>
-<label class="sidebar-league"><input type="checkbox" value="womens-college-basketball"  onchange="filterLeagues()"> NCAAW <span class="sidebar-count">2</span></label>
-<label class="sidebar-league"><input type="checkbox" value="eng.1"  onchange="filterLeagues()"> EPL <span class="sidebar-count">3</span></label>
+<label class="sidebar-league"><input type="checkbox" value="womens-college-basketball"  onchange="filterLeagues()"> NCAAW <span class="sidebar-count">7</span></label>
+<label class="sidebar-league"><input type="checkbox" value="eng.1"  onchange="filterLeagues()"> EPL</label>
 <label class="sidebar-league"><input type="checkbox" value="esp.1"  onchange="filterLeagues()"> La Liga</label>
 <label class="sidebar-league"><input type="checkbox" value="ger.1"  onchange="filterLeagues()"> Bundesliga</label>
 <label class="sidebar-league"><input type="checkbox" value="ita.1"  onchange="filterLeagues()"> Serie A</label>
@@ -774,7 +774,7 @@ footer {
   <div class="header-left">
     <button class="burger" onclick="toggleSidebar()" title="Filter leagues">&#9776;</button>
     <h1>Sports Today</h1>
-    <span class="header-date">Sunday, December 27</span>
+    <span class="header-date">Monday, December 28</span>
   </div>
   <div class="view-toggle" title="Switch between your personalised view and all games for checked leagues">
     <span class="view-toggle-label">My View</span>
@@ -798,374 +798,247 @@ footer {
       <option value="Europe/Vienna">Vienna</option>
     </select>
   </div>
-  <span class="updated">Updated 5:56 PM PST</span>
+  <span class="updated">Updated 1:10 AM PST</span>
 </header>
 <div id="tab-dashboard" class="tab-content active">
-<section class="tier-section tier-s"><div class="league-label"><span class="league-icon">🏀</span> NBA</div>
-<div class="games-grid tier-s-grid">
-<div class="game-card large favorite expandable" data-league="nba" data-home-abbr="LAC" data-away-abbr="PHI" data-game-id="401910205" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798423200000" data-orig-tier="S" style="border-left: 4px solid #12173f;" onclick="toggleDetail(this, event)">
-  <div class="game-status"><span class="status-text"> <span class="game-time-display">6:00 PM</span></span> <span class="broadcast">NBA League Pass</span> <span class="event-type">STD</span></div>
-  <div class="team-row">
-    <img src="https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png" alt="PHI" class="team-logo" width="32" height="32">
-    <span class="team-name">Philadelphia 76ers</span>
-    <span class="record">20-11</span>
-    <span class="score score-away" style="display:none"></span>
-  </div>
-  <div class="team-row">
-    <img src="https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png" alt="LAC" class="team-logo" width="32" height="32">
-    <span class="team-name">LA Clippers</span>
-    <span class="record">6-24</span>
-    <span class="score score-home" style="display:none"></span>
-  </div>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910205/76ers-clippers" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910205" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-</div></section>
-<section class="tier-section tier-a"><div class="league-label"><span class="league-icon">🏈</span> NFL</div>
+<section class="tier-section tier-a"><div class="league-label"><span class="league-icon">🏈</span> NCAAF</div>
 <div class="games-grid tier-a-grid">
-<div class="game-card medium expandable" data-league="nfl" data-home-abbr="ATL" data-away-abbr="TB" data-game-id="401873146" data-sport="football" data-state="post" data-season-type="2" data-utc="1798394400000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; CBS &middot; STD</div>
+<div class="game-card medium expandable" data-league="college-football" data-home-abbr="VT" data-away-abbr="ARMY" data-game-id="401874423" data-sport="football" data-state="pre" data-season-type="3" data-utc="1798484400000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
+  <div class="medium-status"><span class="status-text"> <span class="game-time-display">11:00 AM</span></span> &middot; ESPN &middot; Bowl Game</div>
   <div class="medium-matchup">
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png" alt="TB" class="team-logo" width="20" height="20"> <span class="abbr">TB</span>
-    <span class="record-sm">6-9</span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/349.png" alt="ARMY" class="team-logo" width="20" height="20"> <span class="abbr">ARMY</span>
+    <span class="record-sm">7-5</span>
     <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png" alt="ATL" class="team-logo" width="20" height="20"> <span class="abbr">ATL</span>
-    <span class="record-sm">4-11</span>
-    <span class="medium-score"><span class="score-away">26</span> - <span class="score-home">9</span></span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/259.png" alt="VT" class="team-logo" width="20" height="20"> <span class="abbr">VT</span>
+    <span class="record-sm">6-6</span>
+    <span class="medium-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
   </div>
-  <div class="detail-panel"><a href="https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nfl/boxscore/_/gameId/401873146" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nfl/standings" target="_blank" class="detail-link">Standings</a></div>
+  <div class="detail-panel"><a href="https://www.espn.com/college-football/game/_/gameId/401874423/army-virginia-tech" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/college-football/boxscore/_/gameId/401874423" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/college-football/bracket" target="_blank" class="detail-link">Bracket</a></div>
 </div>
-<div class="game-card medium expandable" data-league="nfl" data-home-abbr="MIA" data-away-abbr="LAC" data-game-id="401873150" data-sport="football" data-state="post" data-season-type="2" data-utc="1798394400000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; Fox &middot; STD</div>
+<div class="game-card medium expandable" data-league="college-football" data-home-abbr="ARIZ" data-away-abbr="DUKE" data-game-id="401915453" data-sport="football" data-state="pre" data-season-type="3" data-utc="1798495200000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
+  <div class="medium-status"><span class="status-text"> <span class="game-time-display">2:00 PM</span></span> &middot; CW &middot; Bowl Game</div>
   <div class="medium-matchup">
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png" alt="LAC" class="team-logo" width="20" height="20"> <span class="abbr">LAC</span>
-    <span class="record-sm">3-12</span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/150.png" alt="DUKE" class="team-logo" width="20" height="20"> <span class="abbr">DUKE</span>
+    <span class="record-sm">7-5</span>
     <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png" alt="MIA" class="team-logo" width="20" height="20"> <span class="abbr">MIA</span>
-    <span class="record-sm">1-14</span>
-    <span class="medium-score"><span class="score-away">22</span> - <span class="score-home">20</span></span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/12.png" alt="ARIZ" class="team-logo" width="20" height="20"> <span class="abbr">ARIZ</span>
+    <span class="record-sm">9-3</span>
+    <span class="medium-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
   </div>
-  <div class="detail-panel"><a href="https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nfl/boxscore/_/gameId/401873150" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nfl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="game-card medium expandable" data-league="nfl" data-home-abbr="NO" data-away-abbr="ARI" data-game-id="401873148" data-sport="football" data-state="post" data-season-type="2" data-utc="1798394400000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; Fox &middot; STD</div>
-  <div class="medium-matchup">
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png" alt="ARI" class="team-logo" width="20" height="20"> <span class="abbr">ARI</span>
-    <span class="record-sm">4-11</span>
-    <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png" alt="NO" class="team-logo" width="20" height="20"> <span class="abbr">NO</span>
-    <span class="record-sm">5-10</span>
-    <span class="medium-score"><span class="score-away">16</span> - <span class="score-home">41</span></span>
-  </div>
-  <div class="detail-panel"><a href="https://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nfl/boxscore/_/gameId/401873148" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nfl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="game-card medium expandable" data-league="nfl" data-home-abbr="NYJ" data-away-abbr="NE" data-game-id="401873151" data-sport="football" data-state="post" data-season-type="2" data-utc="1798394400000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; CBS &middot; STD</div>
-  <div class="medium-matchup">
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png" alt="NE" class="team-logo" width="20" height="20"> <span class="abbr">NE</span>
-    <span class="record-sm">8-7</span>
-    <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png" alt="NYJ" class="team-logo" width="20" height="20"> <span class="abbr">NYJ</span>
-    <span class="record-sm">6-9</span>
-    <span class="medium-score"><span class="score-away">0</span> - <span class="score-home">34</span></span>
-  </div>
-  <div class="detail-panel"><a href="https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nfl/boxscore/_/gameId/401873151" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nfl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="game-card medium expandable" data-league="nfl" data-home-abbr="PIT" data-away-abbr="CAR" data-game-id="401873144" data-sport="football" data-state="post" data-season-type="2" data-utc="1798394400000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; Fox &middot; STD</div>
-  <div class="medium-matchup">
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png" alt="CAR" class="team-logo" width="20" height="20"> <span class="abbr">CAR</span>
-    <span class="record-sm">9-6</span>
-    <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png" alt="PIT" class="team-logo" width="20" height="20"> <span class="abbr">PIT</span>
-    <span class="record-sm">8-6-1</span>
-    <span class="medium-score"><span class="score-away">16</span> - <span class="score-home">6</span></span>
-  </div>
-  <div class="detail-panel"><a href="https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nfl/boxscore/_/gameId/401873144" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nfl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="game-card medium expandable" data-league="nfl" data-home-abbr="BAL" data-away-abbr="CLE" data-game-id="401873149" data-sport="football" data-state="post" data-season-type="2" data-utc="1798394400000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final/OT</span></span> &middot; CBS &middot; STD</div>
-  <div class="medium-matchup">
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png" alt="CLE" class="team-logo" width="20" height="20"> <span class="abbr">CLE</span>
-    <span class="record-sm">8-7</span>
-    <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png" alt="BAL" class="team-logo" width="20" height="20"> <span class="abbr">BAL</span>
-    <span class="record-sm">5-9-1</span>
-    <span class="medium-score"><span class="score-away">20</span> - <span class="score-home">23</span></span>
-  </div>
-  <div class="detail-panel"><a href="https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nfl/boxscore/_/gameId/401873149" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nfl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="game-card medium expandable" data-league="nfl" data-home-abbr="LV" data-away-abbr="TEN" data-game-id="401873152" data-sport="football" data-state="post" data-season-type="2" data-utc="1798405500000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; Fox &middot; STD</div>
-  <div class="medium-matchup">
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png" alt="TEN" class="team-logo" width="20" height="20"> <span class="abbr">TEN</span>
-    <span class="record-sm">3-12</span>
-    <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png" alt="LV" class="team-logo" width="20" height="20"> <span class="abbr">LV</span>
-    <span class="record-sm">6-9</span>
-    <span class="medium-score"><span class="score-away">10</span> - <span class="score-home">16</span></span>
-  </div>
-  <div class="detail-panel"><a href="https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nfl/boxscore/_/gameId/401873152" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nfl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="game-card medium expandable" data-league="nfl" data-home-abbr="KC" data-away-abbr="SF" data-game-id="401873153" data-sport="football" data-state="post" data-season-type="2" data-utc="1798406700000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; CBS &middot; STD</div>
-  <div class="medium-matchup">
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png" alt="SF" class="team-logo" width="20" height="20"> <span class="abbr">SF</span>
-    <span class="record-sm">13-2</span>
-    <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png" alt="KC" class="team-logo" width="20" height="20"> <span class="abbr">KC</span>
-    <span class="record-sm">10-5</span>
-    <span class="medium-score"><span class="score-away">9</span> - <span class="score-home">20</span></span>
-  </div>
-  <div class="detail-panel"><a href="https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nfl/boxscore/_/gameId/401873153" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nfl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="game-card medium expandable" data-league="nfl" data-home-abbr="DAL" data-away-abbr="JAX" data-game-id="401873154" data-sport="football" data-state="in" data-season-type="2" data-utc="1798420800000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot live"></span> <span class="game-time-display">4:03 - 1st</span></span> &middot; NBC &middot; STD</div>
-  <div class="medium-matchup">
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png" alt="JAX" class="team-logo" width="20" height="20"> <span class="abbr">JAX</span>
-    <span class="record-sm">10-4</span>
-    <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png" alt="DAL" class="team-logo" width="20" height="20"> <span class="abbr">DAL</span>
-    <span class="record-sm">5-9</span>
-    <span class="medium-score"><span class="score-away">14</span> - <span class="score-home">0</span></span>
-  </div>
-  <div class="detail-panel"><a href="https://www.espn.com/nfl/game/_/gameId/401873154" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nfl/boxscore/_/gameId/401873154" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nfl/standings" target="_blank" class="detail-link">Standings</a></div>
+  <div class="detail-panel"><a href="https://www.espn.com/college-football/game/_/gameId/401915453/duke-arizona" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/college-football/boxscore/_/gameId/401915453" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/college-football/bracket" target="_blank" class="detail-link">Bracket</a></div>
 </div>
 </div>
 <div class="league-label"><span class="league-icon">🏀</span> NCAAM</div>
 <div class="games-grid tier-a-grid">
-<div class="game-card medium expandable" data-league="mens-college-basketball" data-home-abbr="DUQ" data-away-abbr="CLRY" data-game-id="401925784" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798398000000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; ESPN+ &middot; STD</div>
+<div class="game-card medium expandable" data-league="mens-college-basketball" data-home-abbr="MISS" data-away-abbr="JKST" data-game-id="401921041" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798502400000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
+  <div class="medium-status"><span class="status-text"> <span class="game-time-display">4:00 PM</span></span> &middot; SECN+ &middot; STD</div>
   <div class="medium-matchup">
-    <img src="https://a.espncdn.com/guid/ad886e65-a9d3-39df-8582-59e796abdf30/logos/default.png" alt="CLRY" class="team-logo" width="20" height="20"> <span class="abbr">CLRY</span>
-    <span class="record-sm"></span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png" alt="JKST" class="team-logo" width="20" height="20"> <span class="abbr">JKST</span>
+    <span class="record-sm">2-11</span>
     <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png" alt="DUQ" class="team-logo" width="20" height="20"> <span class="abbr">DUQ</span>
-    <span class="record-sm">9-5</span>
-    <span class="medium-score"><span class="score-away">77</span> - <span class="score-home">100</span></span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/145.png" alt="MISS" class="team-logo" width="20" height="20"> <span class="abbr">MISS</span>
+    <span class="record-sm">12-1</span>
+    <span class="medium-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
   </div>
-  <div class="detail-panel"><a href="https://www.espn.com/mens-college-basketball/game/_/gameId/401925784/cleary-duquesne" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401925784" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/mens-college-basketball/standings" target="_blank" class="detail-link">Standings</a></div>
+  <div class="detail-panel"><a href="https://www.espn.com/mens-college-basketball/game/_/gameId/401921041/jackson-st-ole-miss" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401921041" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/mens-college-basketball/standings" target="_blank" class="detail-link">Standings</a></div>
 </div>
-<div class="game-card medium expandable" data-league="mens-college-basketball" data-home-abbr="SLU" data-away-abbr="MOBU" data-game-id="401911260" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798401600000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; ESPN+ &middot; STD</div>
+<div class="game-card medium expandable" data-league="mens-college-basketball" data-home-abbr="UK" data-away-abbr="GWEB" data-game-id="401911400" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798502400000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
+  <div class="medium-status"><span class="status-text"> <span class="game-time-display">4:00 PM</span></span> &middot; SEC Network &middot; STD</div>
   <div class="medium-matchup">
-    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/2880.png" alt="MOBU" class="team-logo" width="20" height="20"> <span class="abbr">MOBU</span>
-    <span class="record-sm"></span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png" alt="GWEB" class="team-logo" width="20" height="20"> <span class="abbr">GWEB</span>
+    <span class="record-sm">4-10</span>
     <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/139.png" alt="SLU" class="team-logo" width="20" height="20"> <span class="abbr">SLU</span>
-    <span class="record-sm">10-4</span>
-    <span class="medium-score"><span class="score-away">62</span> - <span class="score-home">104</span></span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/96.png" alt="UK" class="team-logo" width="20" height="20"> <span class="abbr">UK</span>
+    <span class="record-sm">10-3</span>
+    <span class="medium-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
   </div>
-  <div class="detail-panel"><a href="https://www.espn.com/mens-college-basketball/game/_/gameId/401911260/missouri-bapt-saint-louis" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911260" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/mens-college-basketball/standings" target="_blank" class="detail-link">Standings</a></div>
+  <div class="detail-panel"><a href="https://www.espn.com/mens-college-basketball/game/_/gameId/401911400/gardner-webb-kentucky" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911400" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/mens-college-basketball/standings" target="_blank" class="detail-link">Standings</a></div>
 </div>
-<div class="game-card medium expandable" data-league="mens-college-basketball" data-home-abbr="SHSU" data-away-abbr="OLLU" data-game-id="401928799" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798403400000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; STD</div>
+<div class="game-card medium expandable" data-league="mens-college-basketball" data-home-abbr="TTU" data-away-abbr="MVSU" data-game-id="401921138" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798504200000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
+  <div class="medium-status"><span class="status-text"> <span class="game-time-display">4:30 PM</span></span> &middot; ESPN+ &middot; STD</div>
   <div class="medium-matchup">
-     <span class="abbr">OLLU</span>
-    <span class="record-sm"></span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png" alt="MVSU" class="team-logo" width="20" height="20"> <span class="abbr">MVSU</span>
+    <span class="record-sm">0-12</span>
     <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png" alt="SHSU" class="team-logo" width="20" height="20"> <span class="abbr">SHSU</span>
-    <span class="record-sm">8-6</span>
-    <span class="medium-score"><span class="score-away">70</span> - <span class="score-home">94</span></span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png" alt="TTU" class="team-logo" width="20" height="20"> <span class="abbr">TTU</span>
+    <span class="record-sm">9-3</span>
+    <span class="medium-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
   </div>
-  <div class="detail-panel"><a href="https://www.espn.com/mens-college-basketball/game/_/gameId/401928799/lady-of-lake-sam-houston" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401928799" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/mens-college-basketball/standings" target="_blank" class="detail-link">Standings</a></div>
+  <div class="detail-panel"><a href="https://www.espn.com/mens-college-basketball/game/_/gameId/401921138/miss-valley-st-texas-tech" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401921138" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/mens-college-basketball/standings" target="_blank" class="detail-link">Standings</a></div>
 </div>
-<div class="game-card medium expandable" data-league="mens-college-basketball" data-home-abbr="GMU" data-away-abbr="MCD" data-game-id="401920083" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798405200000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
-  <div class="medium-status"><span class="status-text"><span class="state-dot final"></span> <span class="game-time-display">Final</span></span> &middot; ESPN+ &middot; STD</div>
+<div class="game-card medium expandable" data-league="mens-college-basketball" data-home-abbr="LSU" data-away-abbr="WSU" data-game-id="401921814" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798506000000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
+  <div class="medium-status"><span class="status-text"> <span class="game-time-display">5:00 PM</span></span> &middot; SECN+ &middot; STD</div>
   <div class="medium-matchup">
-    <img src="https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png" alt="MCD" class="team-logo" width="20" height="20"> <span class="abbr">MCD</span>
-    <span class="record-sm"></span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/265.png" alt="WSU" class="team-logo" width="20" height="20"> <span class="abbr">WSU</span>
+    <span class="record-sm">6-9</span>
     <span class="at">@</span>
-    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png" alt="GMU" class="team-logo" width="20" height="20"> <span class="abbr">GMU</span>
-    <span class="record-sm">12-2</span>
-    <span class="medium-score"><span class="score-away">33</span> - <span class="score-home">93</span></span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/99.png" alt="LSU" class="team-logo" width="20" height="20"> <span class="abbr">LSU</span>
+    <span class="record-sm">12-0</span>
+    <span class="medium-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
   </div>
-  <div class="detail-panel"><a href="https://www.espn.com/mens-college-basketball/game/_/gameId/401920083/mcdaniel-george-mason" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920083" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/mens-college-basketball/standings" target="_blank" class="detail-link">Standings</a></div>
+  <div class="detail-panel"><a href="https://www.espn.com/mens-college-basketball/game/_/gameId/401921814/washington-st-lsu" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401921814" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/mens-college-basketball/standings" target="_blank" class="detail-link">Standings</a></div>
+</div>
+<div class="game-card medium expandable" data-league="mens-college-basketball" data-home-abbr="ARIZ" data-away-abbr="UIW" data-game-id="401909749" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798509600000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
+  <div class="medium-status"><span class="status-text"> <span class="game-time-display">6:00 PM</span></span> &middot; truTV &middot; STD</div>
+  <div class="medium-matchup">
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png" alt="UIW" class="team-logo" width="20" height="20"> <span class="abbr">UIW</span>
+    <span class="record-sm">2-12</span>
+    <span class="at">@</span>
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/12.png" alt="ARIZ" class="team-logo" width="20" height="20"> <span class="abbr">ARIZ</span>
+    <span class="record-sm">11-2</span>
+    <span class="medium-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  </div>
+  <div class="detail-panel"><a href="https://www.espn.com/mens-college-basketball/game/_/gameId/401909749/incarnate-word-arizona" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401909749" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/mens-college-basketball/standings" target="_blank" class="detail-link">Standings</a></div>
+</div>
+</div>
+<div class="league-label"><span class="league-icon">🏈</span> NFL</div>
+<div class="games-grid tier-a-grid">
+<div class="game-card medium expandable" data-league="nfl" data-home-abbr="DET" data-away-abbr="NYG" data-game-id="401873155" data-sport="football" data-state="pre" data-season-type="2" data-utc="1798506900000" data-orig-tier="A" style="" onclick="toggleDetail(this, event)">
+  <div class="medium-status"><span class="status-text"> <span class="game-time-display">5:15 PM</span></span> &middot; ESPN &middot; STD</div>
+  <div class="medium-matchup">
+    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png" alt="NYG" class="team-logo" width="20" height="20"> <span class="abbr">NYG</span>
+    <span class="record-sm">8-5-1</span>
+    <span class="at">@</span>
+    <img src="https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png" alt="DET" class="team-logo" width="20" height="20"> <span class="abbr">DET</span>
+    <span class="record-sm">11-3</span>
+    <span class="medium-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  </div>
+  <div class="detail-panel"><a href="https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nfl/boxscore/_/gameId/401873155" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nfl/standings" target="_blank" class="detail-link">Standings</a></div>
 </div>
 </div></section>
-<section class="tier-section tier-b"><div class="league-label"><span class="league-icon">🏒</span> NHL</div>
+<section class="tier-section tier-b"><div class="league-label"><span class="league-icon">🏀</span> NBA</div>
 <div class="games-grid tier-b-grid">
-<div class="compact-row favorite expandable" data-league="nhl" data-home-abbr="CHI" data-away-abbr="PHI" data-game-id="401893005" data-sport="hockey" data-state="post" data-season-type="2" data-utc="1798401600000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final</span></span></span>
-  <span class="compact-matchup">PHI @ CHI</span>
-  <span class="compact-score"><span class="score-away">1</span>-<span class="score-home">3</span></span>
-  <span class="compact-extra">ESPN+ &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893005/flyers-blackhawks" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893005" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-</div>
-<div class="league-label"><span class="league-icon">🏀</span> NBA</div>
-<div class="games-grid tier-b-grid">
-<div class="compact-row expandable" data-league="nba" data-home-abbr="HOU" data-away-abbr="OKC" data-game-id="401910195" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798403400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final</span></span></span>
-  <span class="compact-matchup">OKC @ HOU</span>
-  <span class="compact-score"><span class="score-away">119</span>-<span class="score-home">102</span></span>
-  <span class="compact-extra">NBA League Pass &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910195/thunder-rockets" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910195" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nba" data-home-abbr="CLE" data-away-abbr="WSH" data-game-id="401910196" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798412400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final</span></span></span>
-  <span class="compact-matchup">WSH @ CLE</span>
-  <span class="compact-score"><span class="score-away">104</span>-<span class="score-home">123</span></span>
-  <span class="compact-extra">NBA League Pass &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910196" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nba" data-home-abbr="MIA" data-away-abbr="CHA" data-game-id="401910197" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798412400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final</span></span></span>
-  <span class="compact-matchup">CHA @ MIA</span>
-  <span class="compact-score"><span class="score-away">129</span>-<span class="score-home">123</span></span>
-  <span class="compact-extra">NBA League Pass &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910197/hornets-heat" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910197" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nba" data-home-abbr="NY" data-away-abbr="BKN" data-game-id="401910198" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798412400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final</span></span></span>
-  <span class="compact-matchup">BKN @ NY</span>
-  <span class="compact-score"><span class="score-away">106</span>-<span class="score-home">115</span></span>
-  <span class="compact-extra">NBA League Pass &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910198/nets-knicks" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910198" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nba" data-home-abbr="ORL" data-away-abbr="MIL" data-game-id="401910199" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798412400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final</span></span></span>
-  <span class="compact-matchup">MIL @ ORL</span>
-  <span class="compact-score"><span class="score-away">92</span>-<span class="score-home">113</span></span>
-  <span class="compact-extra">NBA League Pass &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910199/bucks-magic" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910199" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nba" data-home-abbr="SAC" data-away-abbr="UTAH" data-game-id="401910200" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798412400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final</span></span></span>
-  <span class="compact-matchup">UTAH @ SAC</span>
-  <span class="compact-score"><span class="score-away">122</span>-<span class="score-home">117</span></span>
-  <span class="compact-extra">NBA League Pass &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910200/jazz-kings" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910200" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nba" data-home-abbr="DET" data-away-abbr="POR" data-game-id="401910201" data-sport="basketball" data-state="in" data-season-type="2" data-utc="1798416000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot live"></span><span class="game-time-display">1:46 - 3rd</span></span></span>
-  <span class="compact-matchup">POR @ DET</span>
-  <span class="compact-score"><span class="score-away">59</span>-<span class="score-home">83</span></span>
-  <span class="compact-extra">NBA League Pass &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910201" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910201" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nba" data-home-abbr="SA" data-away-abbr="ATL" data-game-id="401910202" data-sport="basketball" data-state="in" data-season-type="2" data-utc="1798416000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot live"></span><span class="game-time-display">7:33 - 4th</span></span></span>
-  <span class="compact-matchup">ATL @ SA</span>
-  <span class="compact-score"><span class="score-away">79</span>-<span class="score-home">113</span></span>
-  <span class="compact-extra">NBA League Pass &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910202" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910202" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nba" data-home-abbr="DEN" data-away-abbr="IND" data-game-id="401910203" data-sport="basketball" data-state="in" data-season-type="2" data-utc="1798419600000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot live"></span><span class="game-time-display">6:22 - 2nd</span></span></span>
-  <span class="compact-matchup">IND @ DEN</span>
-  <span class="compact-score"><span class="score-away">30</span>-<span class="score-home">41</span></span>
-  <span class="compact-extra">NBA League Pass &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910203" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910203" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nba" data-home-abbr="GS" data-away-abbr="MIN" data-game-id="401910204" data-sport="basketball" data-state="in" data-season-type="2" data-utc="1798421400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot live"></span><span class="game-time-display">5:24 - 1st</span></span></span>
-  <span class="compact-matchup">MIN @ GS</span>
-  <span class="compact-score"><span class="score-away">9</span>-<span class="score-home">14</span></span>
-  <span class="compact-extra">NBA League Pass &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910204" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910204" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nba" data-home-abbr="LAL" data-away-abbr="MEM" data-game-id="401910206" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798423200000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="game-time-display">6:00 PM</span></span></span>
-  <span class="compact-matchup">MEM @ LAL</span>
+<div class="compact-row expandable" data-league="nba" data-home-abbr="TOR" data-away-abbr="NO" data-game-id="401910207" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798504200000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">4:30 PM</span></span></span>
+  <span class="compact-matchup">NO @ TOR</span>
   <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
-  <span class="compact-extra">NBA TV &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910206/grizzlies-lakers" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910206" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
+  <span class="compact-extra">NBA League Pass &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910207/pelicans-raptors" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910207" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
+</div>
+<div class="compact-row expandable" data-league="nba" data-home-abbr="BOS" data-away-abbr="CLE" data-game-id="401910208" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798506000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">5:00 PM</span></span></span>
+  <span class="compact-matchup">CLE @ BOS</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">NBC &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910208" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
+</div>
+<div class="compact-row expandable" data-league="nba" data-home-abbr="PHX" data-away-abbr="GS" data-game-id="401910209" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798509600000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">6:00 PM</span></span></span>
+  <span class="compact-matchup">GS @ PHX</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">NBA League Pass &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910209/warriors-suns" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910209" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
+</div>
+<div class="compact-row expandable" data-league="nba" data-home-abbr="DEN" data-away-abbr="MIN" data-game-id="401910210" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798515000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">7:30 PM</span></span></span>
+  <span class="compact-matchup">MIN @ DEN</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">NBC &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nba/game/_/gameId/401910210/timberwolves-nuggets" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nba/boxscore/_/gameId/401910210" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nba/standings" target="_blank" class="detail-link">Standings</a></div>
 </div>
 </div></section>
-<section class="tier-section tier-extra" id="extra-games" data-extra="1" style="display:none;"><div class="league-label"><span class="league-icon">⚽</span> Premier League</div>
+<section class="tier-section tier-extra" id="extra-games" data-extra="1" style="display:none;"><div class="league-label"><span class="league-icon">🏒</span> NHL</div>
 <div class="games-grid tier-b-grid">
-<div class="compact-row expandable" data-league="eng.1" data-home-abbr="COV" data-away-abbr="CHE" data-game-id="401878736" data-sport="soccer" data-state="post" data-season-type="14308" data-utc="1798380000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">FT</span></span></span>
-  <span class="compact-matchup">CHE @ COV</span>
-  <span class="compact-score"><span class="score-away">3</span>-<span class="score-home">1</span></span>
-  <span class="compact-extra">USA Net</span>
-  <div class="detail-panel"><a href="https://www.espn.com/soccer/match/_/gameId/401878736/chelsea-coventry-city" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/soccer/boxscore/_/gameId/401878736" target="_blank" class="detail-link">Box Score</a></div>
+<div class="compact-row expandable" data-league="nhl" data-home-abbr="MIN" data-away-abbr="VGK" data-game-id="401893012" data-sport="hockey" data-state="pre" data-season-type="2" data-utc="1798484400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">11:00 AM</span></span></span>
+  <span class="compact-matchup">VGK @ MIN</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">ESPN+ &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893012/golden-knights-wild" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893012" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
 </div>
-<div class="compact-row expandable" data-league="eng.1" data-home-abbr="MAN" data-away-abbr="NFO" data-game-id="401879195" data-sport="soccer" data-state="post" data-season-type="14308" data-utc="1798389000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">FT</span></span></span>
-  <span class="compact-matchup">NFO @ MAN</span>
-  <span class="compact-score"><span class="score-away">0</span>-<span class="score-home">2</span></span>
-  <span class="compact-extra">USA Net</span>
-  <div class="detail-panel"><a href="https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-manchester-united" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/soccer/boxscore/_/gameId/401879195" target="_blank" class="detail-link">Box Score</a></div>
+<div class="compact-row expandable" data-league="nhl" data-home-abbr="BUF" data-away-abbr="DET" data-game-id="401893013" data-sport="hockey" data-state="pre" data-season-type="2" data-utc="1798502400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">4:00 PM</span></span></span>
+  <span class="compact-matchup">DET @ BUF</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">ESPN+ &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893013/red-wings-sabres" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893013" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
 </div>
-<div class="compact-row expandable" data-league="eng.1" data-home-abbr="CRY" data-away-abbr="ARS" data-game-id="401878735" data-sport="soccer" data-state="post" data-season-type="14308" data-utc="1798398000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">FT</span></span></span>
-  <span class="compact-matchup">ARS @ CRY</span>
-  <span class="compact-score"><span class="score-away">1</span>-<span class="score-home">1</span></span>
-  <span class="compact-extra">NBC</span>
-  <div class="detail-panel"><a href="https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/soccer/boxscore/_/gameId/401878735" target="_blank" class="detail-link">Box Score</a></div>
+<div class="compact-row expandable" data-league="nhl" data-home-abbr="FLA" data-away-abbr="NSH" data-game-id="401893014" data-sport="hockey" data-state="pre" data-season-type="2" data-utc="1798502400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">4:00 PM</span></span></span>
+  <span class="compact-matchup">NSH @ FLA</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">ESPN+ &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893014/predators-panthers" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893014" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
 </div>
+<div class="compact-row expandable" data-league="nhl" data-home-abbr="WSH" data-away-abbr="EDM" data-game-id="401893015" data-sport="hockey" data-state="pre" data-season-type="2" data-utc="1798502400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">4:00 PM</span></span></span>
+  <span class="compact-matchup">EDM @ WSH</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">ESPN+ &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893015/oilers-capitals" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893015" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
 </div>
-<div class="league-label"><span class="league-icon">⚽</span> Men's International Friendly</div>
-<div class="games-grid tier-b-grid">
-<div class="compact-row expandable" data-league="fifa.friendly" data-home-abbr="KSA" data-away-abbr="QAT" data-game-id="401931475" data-sport="soccer" data-state="post" data-season-type="13708" data-utc="1798383600000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Canceled</span></span></span>
-  <span class="compact-matchup">QAT @ KSA</span>
-  <span class="compact-score"><span class="score-away">0</span>-<span class="score-home">0</span></span>
-  <span class="compact-extra"></span>
-  <div class="detail-panel"><a href="https://www.espn.com/soccer/match/_/gameId/401931475/qatar-saudi-arabia" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/soccer/boxscore/_/gameId/401931475" target="_blank" class="detail-link">Box Score</a></div>
+<div class="compact-row expandable" data-league="nhl" data-home-abbr="CAR" data-away-abbr="TB" data-game-id="401893016" data-sport="hockey" data-state="pre" data-season-type="2" data-utc="1798502400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">4:00 PM</span></span></span>
+  <span class="compact-matchup">TB @ CAR</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">ESPN+ &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893016/lightning-hurricanes" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893016" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
+</div>
+<div class="compact-row expandable" data-league="nhl" data-home-abbr="WPG" data-away-abbr="SJ" data-game-id="401893017" data-sport="hockey" data-state="pre" data-season-type="2" data-utc="1798506000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">5:00 PM</span></span></span>
+  <span class="compact-matchup">SJ @ WPG</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">ESPN+ &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893017/sharks-jets" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893017" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
+</div>
+<div class="compact-row expandable" data-league="nhl" data-home-abbr="VAN" data-away-abbr="LA" data-game-id="401893018" data-sport="hockey" data-state="pre" data-season-type="2" data-utc="1798511400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">6:30 PM</span></span></span>
+  <span class="compact-matchup">LA @ VAN</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">ESPN+ &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893018/kings-canucks" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893018" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
 </div>
 </div>
 <div class="league-label"><span class="league-icon">🏀</span> NCAAW</div>
 <div class="games-grid tier-b-grid">
-<div class="compact-row expandable" data-league="womens-college-basketball" data-home-abbr="LSU" data-away-abbr="ALCN" data-game-id="401912976" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798401600000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final</span></span></span>
-  <span class="compact-matchup">ALCN @ LSU</span>
-  <span class="compact-score"><span class="score-away">37</span>-<span class="score-home">125</span></span>
+<div class="compact-row expandable" data-league="womens-college-basketball" data-home-abbr="VT" data-away-abbr="COFC" data-game-id="401916023" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798484400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">11:00 AM</span></span></span>
+  <span class="compact-matchup">COFC @ VT</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">ACCNX &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/womens-college-basketball/game/_/gameId/401916023/charleston-virginia-tech" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401916023" target="_blank" class="detail-link">Box Score</a></div>
+</div>
+<div class="compact-row expandable" data-league="womens-college-basketball" data-home-abbr="UK" data-away-abbr="KENT" data-game-id="401929061" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798488000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">12:00 PM</span></span></span>
+  <span class="compact-matchup">KENT @ UK</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
   <span class="compact-extra">SECN+ &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/womens-college-basketball/game/_/gameId/401912976/alcorn-st-lsu" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401912976" target="_blank" class="detail-link">Box Score</a></div>
+  <div class="detail-panel"><a href="https://www.espn.com/womens-college-basketball/game/_/gameId/401929061/kent-state-kentucky" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401929061" target="_blank" class="detail-link">Box Score</a></div>
 </div>
-<div class="compact-row expandable" data-league="womens-college-basketball" data-home-abbr="MISS" data-away-abbr="MVSU" data-game-id="401923422" data-sport="basketball" data-state="post" data-season-type="2" data-utc="1798401600000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final</span></span></span>
-  <span class="compact-matchup">MVSU @ MISS</span>
-  <span class="compact-score"><span class="score-away">51</span>-<span class="score-home">94</span></span>
+<div class="compact-row expandable" data-league="womens-college-basketball" data-home-abbr="SC" data-away-abbr="GWEB" data-game-id="401911502" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798498800000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">3:00 PM</span></span></span>
+  <span class="compact-matchup">GWEB @ SC</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
   <span class="compact-extra">SECN+ &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/womens-college-basketball/game/_/gameId/401923422/miss-valley-st-ole-miss" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401923422" target="_blank" class="detail-link">Box Score</a></div>
+  <div class="detail-panel"><a href="https://www.espn.com/womens-college-basketball/game/_/gameId/401911502/gardner-webb-south-carolina" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401911502" target="_blank" class="detail-link">Box Score</a></div>
 </div>
+<div class="compact-row expandable" data-league="womens-college-basketball" data-home-abbr="DUKE" data-away-abbr="SYR" data-game-id="401918268" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798498800000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">3:00 PM</span></span></span>
+  <span class="compact-matchup">SYR @ DUKE</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">ACC Network &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/womens-college-basketball/game/_/gameId/401918268/syracuse-duke" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918268" target="_blank" class="detail-link">Box Score</a></div>
 </div>
-<div class="league-label"><span class="league-icon">🏒</span> NHL</div>
-<div class="games-grid tier-b-grid">
-<div class="compact-row expandable" data-league="nhl" data-home-abbr="STL" data-away-abbr="NYR" data-game-id="401893007" data-sport="hockey" data-state="post" data-season-type="2" data-utc="1798408800000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final</span></span></span>
-  <span class="compact-matchup">NYR @ STL</span>
-  <span class="compact-score"><span class="score-away">4</span>-<span class="score-home">2</span></span>
-  <span class="compact-extra">ESPN+ &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893007/rangers-blues" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893007" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
+<div class="compact-row expandable" data-league="womens-college-basketball" data-home-abbr="PITT" data-away-abbr="ND" data-game-id="401918269" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798502400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">4:00 PM</span></span></span>
+  <span class="compact-matchup">ND @ PITT</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">ACCNX &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/womens-college-basketball/game/_/gameId/401918269/notre-dame-pitt" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918269" target="_blank" class="detail-link">Box Score</a></div>
 </div>
-<div class="compact-row expandable" data-league="nhl" data-home-abbr="CBJ" data-away-abbr="EDM" data-game-id="401893006" data-sport="hockey" data-state="post" data-season-type="2" data-utc="1798412400000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot final"></span><span class="game-time-display">Final/OT</span></span></span>
-  <span class="compact-matchup">EDM @ CBJ</span>
-  <span class="compact-score"><span class="score-away">4</span>-<span class="score-home">3</span></span>
-  <span class="compact-extra">ESPN+ &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893006" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
+<div class="compact-row expandable" data-league="womens-college-basketball" data-home-abbr="VAN" data-away-abbr="LR" data-game-id="401918839" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798504200000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">4:30 PM</span></span></span>
+  <span class="compact-matchup">LR @ VAN</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">SECN+ &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/womens-college-basketball/game/_/gameId/401918839/little-rock-vanderbilt" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918839" target="_blank" class="detail-link">Box Score</a></div>
 </div>
-<div class="compact-row expandable" data-league="nhl" data-home-abbr="MTL" data-away-abbr="DAL" data-game-id="401893008" data-sport="hockey" data-state="in" data-season-type="2" data-utc="1798416000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot live"></span><span class="game-time-display">End of 2nd</span></span></span>
-  <span class="compact-matchup">DAL @ MTL</span>
-  <span class="compact-score"><span class="score-away">2</span>-<span class="score-home">1</span></span>
-  <span class="compact-extra">ESPN+ &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893008" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893008" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nhl" data-home-abbr="NJ" data-away-abbr="BOS" data-game-id="401893009" data-sport="hockey" data-state="in" data-season-type="2" data-utc="1798416000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot live"></span><span class="game-time-display">End of 2nd</span></span></span>
-  <span class="compact-matchup">BOS @ NJ</span>
-  <span class="compact-score"><span class="score-away">4</span>-<span class="score-home">1</span></span>
-  <span class="compact-extra">ESPN+ &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893009" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893009" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nhl" data-home-abbr="NYI" data-away-abbr="OTT" data-game-id="401893010" data-sport="hockey" data-state="in" data-season-type="2" data-utc="1798416000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot live"></span><span class="game-time-display">End of 2nd</span></span></span>
-  <span class="compact-matchup">OTT @ NYI</span>
-  <span class="compact-score"><span class="score-away">1</span>-<span class="score-home">2</span></span>
-  <span class="compact-extra">ESPN+ &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893010" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893010" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
-</div>
-<div class="compact-row expandable" data-league="nhl" data-home-abbr="ANA" data-away-abbr="COL" data-game-id="401893011" data-sport="hockey" data-state="in" data-season-type="2" data-utc="1798419600000" data-orig-tier="B" onclick="toggleDetail(this, event)">
-  <span class="compact-status"><span class="status-text"><span class="state-dot live"></span><span class="game-time-display">End of 1st</span></span></span>
-  <span class="compact-matchup">COL @ ANA</span>
-  <span class="compact-score"><span class="score-away">0</span>-<span class="score-home">1</span></span>
-  <span class="compact-extra">ESPN+ &middot; STD</span>
-  <div class="detail-panel"><a href="https://www.espn.com/nhl/game/_/gameId/401893011" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/nhl/boxscore/_/gameId/401893011" target="_blank" class="detail-link">Box Score</a> <a href="https://www.espn.com/nhl/standings" target="_blank" class="detail-link">Standings</a></div>
+<div class="compact-row expandable" data-league="womens-college-basketball" data-home-abbr="TEX" data-away-abbr="HARV" data-game-id="401913926" data-sport="basketball" data-state="pre" data-season-type="2" data-utc="1798506000000" data-orig-tier="B" onclick="toggleDetail(this, event)">
+  <span class="compact-status"><span class="status-text"><span class="game-time-display">5:00 PM</span></span></span>
+  <span class="compact-matchup">HARV @ TEX</span>
+  <span class="compact-score"><span class="score-away" style="display:none"></span><span class="score-home" style="display:none"></span></span>
+  <span class="compact-extra">SECN+ &middot; STD</span>
+  <div class="detail-panel"><a href="https://www.espn.com/womens-college-basketball/game/_/gameId/401913926/harvard-texas" target="_blank" class="detail-link">Gamecast</a> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913926" target="_blank" class="detail-link">Box Score</a></div>
 </div>
 </div></section>
 </div>
@@ -1173,190 +1046,108 @@ footer {
 <div id="tab-calendar" class="tab-content">
 <div class="cal-nav">
   <button onclick="changeDate(-1)" class="cal-nav-btn">&larr;</button>
-  <input type="date" id="cal-date" value="2026-12-27" onchange="goToDate(this.value)" class="cal-date-input">
+  <input type="date" id="cal-date" value="2026-12-28" onchange="goToDate(this.value)" class="cal-date-input">
   <button onclick="changeDate(1)" class="cal-nav-btn">&rarr;</button>
 </div>
 <div class="cal-timeline" id="cal-timeline">
-<div class="cal-hour" data-hour="9">
-  <div class="cal-hour-label">9 AM</div>
-  <div class="cal-hour-events"></div>
-</div><div class="cal-hour" data-hour="10">
+<div class="cal-hour" data-hour="10">
   <div class="cal-hour-label">10 AM</div>
-  <div class="cal-hour-events"><div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="ATL" data-away-abbr="TB" data-league="nfl" data-utc="1798394400000">
-  <span class="cal-league">NFL</span>
-  <span class="cal-label">TB @ ATL (26-9)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="MIA" data-away-abbr="LAC" data-league="nfl" data-utc="1798394400000">
-  <span class="cal-league">NFL</span>
-  <span class="cal-label">LAC @ MIA (22-20)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="NO" data-away-abbr="ARI" data-league="nfl" data-utc="1798394400000">
-  <span class="cal-league">NFL</span>
-  <span class="cal-label">ARI @ NO (16-41)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="NYJ" data-away-abbr="NE" data-league="nfl" data-utc="1798394400000">
-  <span class="cal-league">NFL</span>
-  <span class="cal-label">NE @ NYJ (0-34)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="PIT" data-away-abbr="CAR" data-league="nfl" data-utc="1798394400000">
-  <span class="cal-league">NFL</span>
-  <span class="cal-label">CAR @ PIT (16-6)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="BAL" data-away-abbr="CLE" data-league="nfl" data-utc="1798394400000">
-  <span class="cal-league">NFL</span>
-  <span class="cal-label">CLE @ BAL (20-23)</span>
-  <span class="cal-time game-time-display">Final/OT</span>
-  
-</div></div>
+  <div class="cal-hour-events"></div>
 </div><div class="cal-hour" data-hour="11">
   <div class="cal-hour-label">11 AM</div>
-  <div class="cal-hour-events"><div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="DUQ" data-away-abbr="CLRY" data-league="mens-college-basketball" data-utc="1798398000000">
-  <span class="cal-league">NCAAM</span>
-  <span class="cal-label">CLRY @ DUQ (77-100)</span>
-  <span class="cal-time game-time-display">Final</span>
+  <div class="cal-hour-events"><div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="VT" data-away-abbr="ARMY" data-league="college-football" data-utc="1798484400000">
+  <span class="cal-league">NCAAF</span>
+  <span class="cal-label">ARMY @ VT</span>
+  <span class="cal-time game-time-display">11:00 AM</span>
   
 </div></div>
 </div><div class="cal-hour" data-hour="12">
   <div class="cal-hour-label">12 PM</div>
-  <div class="cal-hour-events"><div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="SLU" data-away-abbr="MOBU" data-league="mens-college-basketball" data-utc="1798401600000">
-  <span class="cal-league">NCAAM</span>
-  <span class="cal-label">MOBU @ SLU (62-104)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-fav cal-post" style="border-left-color: #e31937;" data-home-abbr="CHI" data-away-abbr="PHI" data-league="nhl" data-utc="1798401600000">
-  <span class="cal-league">NHL</span>
-  <span class="cal-label">PHI @ CHI (1-3)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="SHSU" data-away-abbr="OLLU" data-league="mens-college-basketball" data-utc="1798403400000">
-  <span class="cal-league">NCAAM</span>
-  <span class="cal-label">OLLU @ SHSU (70-94)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="HOU" data-away-abbr="OKC" data-league="nba" data-utc="1798403400000">
-  <span class="cal-league">NBA</span>
-  <span class="cal-label">OKC @ HOU (119-102)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div></div>
+  <div class="cal-hour-events"></div>
 </div><div class="cal-hour" data-hour="13">
   <div class="cal-hour-label">1 PM</div>
-  <div class="cal-hour-events"><div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="GMU" data-away-abbr="MCD" data-league="mens-college-basketball" data-utc="1798405200000">
-  <span class="cal-league">NCAAM</span>
-  <span class="cal-label">MCD @ GMU (33-93)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="LV" data-away-abbr="TEN" data-league="nfl" data-utc="1798405500000">
-  <span class="cal-league">NFL</span>
-  <span class="cal-label">TEN @ LV (10-16)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="KC" data-away-abbr="SF" data-league="nfl" data-utc="1798406700000">
-  <span class="cal-league">NFL</span>
-  <span class="cal-label">SF @ KC (9-20)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div></div>
+  <div class="cal-hour-events"></div>
 </div><div class="cal-hour" data-hour="14">
   <div class="cal-hour-label">2 PM</div>
-  <div class="cal-hour-events"></div>
+  <div class="cal-hour-events"><div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="ARIZ" data-away-abbr="DUKE" data-league="college-football" data-utc="1798495200000">
+  <span class="cal-league">NCAAF</span>
+  <span class="cal-label">DUKE @ ARIZ</span>
+  <span class="cal-time game-time-display">2:00 PM</span>
+  
+</div></div>
 </div><div class="cal-hour" data-hour="15">
   <div class="cal-hour-label">3 PM</div>
-  <div class="cal-hour-events"><div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="CLE" data-away-abbr="WSH" data-league="nba" data-utc="1798412400000">
-  <span class="cal-league">NBA</span>
-  <span class="cal-label">WSH @ CLE (104-123)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="MIA" data-away-abbr="CHA" data-league="nba" data-utc="1798412400000">
-  <span class="cal-league">NBA</span>
-  <span class="cal-label">CHA @ MIA (129-123)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="NY" data-away-abbr="BKN" data-league="nba" data-utc="1798412400000">
-  <span class="cal-league">NBA</span>
-  <span class="cal-label">BKN @ NY (106-115)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="ORL" data-away-abbr="MIL" data-league="nba" data-utc="1798412400000">
-  <span class="cal-league">NBA</span>
-  <span class="cal-label">MIL @ ORL (92-113)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div>
-<div class="cal-event cal-post" style="border-left-color: #93a1a1;" data-home-abbr="SAC" data-away-abbr="UTAH" data-league="nba" data-utc="1798412400000">
-  <span class="cal-league">NBA</span>
-  <span class="cal-label">UTAH @ SAC (122-117)</span>
-  <span class="cal-time game-time-display">Final</span>
-  
-</div></div>
+  <div class="cal-hour-events"></div>
 </div><div class="cal-hour" data-hour="16">
   <div class="cal-hour-label">4 PM</div>
-  <div class="cal-hour-events"><div class="cal-event cal-in" style="border-left-color: #93a1a1;" data-home-abbr="DET" data-away-abbr="POR" data-league="nba" data-utc="1798416000000">
-  <span class="cal-league">NBA</span>
-  <span class="cal-label">POR @ DET (59-83)</span>
-  <span class="cal-time game-time-display">1:46 - 3rd</span>
+  <div class="cal-hour-events"><div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="MISS" data-away-abbr="JKST" data-league="mens-college-basketball" data-utc="1798502400000">
+  <span class="cal-league">NCAAM</span>
+  <span class="cal-label">JKST @ MISS</span>
+  <span class="cal-time game-time-display">4:00 PM</span>
   
 </div>
-<div class="cal-event cal-in" style="border-left-color: #93a1a1;" data-home-abbr="SA" data-away-abbr="ATL" data-league="nba" data-utc="1798416000000">
+<div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="UK" data-away-abbr="GWEB" data-league="mens-college-basketball" data-utc="1798502400000">
+  <span class="cal-league">NCAAM</span>
+  <span class="cal-label">GWEB @ UK</span>
+  <span class="cal-time game-time-display">4:00 PM</span>
+  
+</div>
+<div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="TTU" data-away-abbr="MVSU" data-league="mens-college-basketball" data-utc="1798504200000">
+  <span class="cal-league">NCAAM</span>
+  <span class="cal-label">MVSU @ TTU</span>
+  <span class="cal-time game-time-display">4:30 PM</span>
+  
+</div>
+<div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="TOR" data-away-abbr="NO" data-league="nba" data-utc="1798504200000">
   <span class="cal-league">NBA</span>
-  <span class="cal-label">ATL @ SA (79-113)</span>
-  <span class="cal-time game-time-display">7:33 - 4th</span>
+  <span class="cal-label">NO @ TOR</span>
+  <span class="cal-time game-time-display">4:30 PM</span>
   
 </div></div>
-</div><div class="cal-hour current-hour" data-hour="17">
+</div><div class="cal-hour" data-hour="17">
   <div class="cal-hour-label">5 PM</div>
-  <div class="cal-hour-events"><div class="cal-event cal-in" style="border-left-color: #93a1a1;" data-home-abbr="DEN" data-away-abbr="IND" data-league="nba" data-utc="1798419600000">
-  <span class="cal-league">NBA</span>
-  <span class="cal-label">IND @ DEN (30-41)</span>
-  <span class="cal-time game-time-display">6:22 - 2nd</span>
+  <div class="cal-hour-events"><div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="LSU" data-away-abbr="WSU" data-league="mens-college-basketball" data-utc="1798506000000">
+  <span class="cal-league">NCAAM</span>
+  <span class="cal-label">WSU @ LSU</span>
+  <span class="cal-time game-time-display">5:00 PM</span>
   
 </div>
-<div class="cal-event cal-in" style="border-left-color: #93a1a1;" data-home-abbr="DAL" data-away-abbr="JAX" data-league="nfl" data-utc="1798420800000">
+<div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="BOS" data-away-abbr="CLE" data-league="nba" data-utc="1798506000000">
+  <span class="cal-league">NBA</span>
+  <span class="cal-label">CLE @ BOS</span>
+  <span class="cal-time game-time-display">5:00 PM</span>
+  
+</div>
+<div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="DET" data-away-abbr="NYG" data-league="nfl" data-utc="1798506900000">
   <span class="cal-league">NFL</span>
-  <span class="cal-label">JAX @ DAL (14-0)</span>
-  <span class="cal-time game-time-display">4:03 - 1st</span>
-  
-</div>
-<div class="cal-event cal-in" style="border-left-color: #93a1a1;" data-home-abbr="GS" data-away-abbr="MIN" data-league="nba" data-utc="1798421400000">
-  <span class="cal-league">NBA</span>
-  <span class="cal-label">MIN @ GS (9-14)</span>
-  <span class="cal-time game-time-display">5:24 - 1st</span>
+  <span class="cal-label">NYG @ DET</span>
+  <span class="cal-time game-time-display">5:15 PM</span>
   
 </div></div>
 </div><div class="cal-hour" data-hour="18">
   <div class="cal-hour-label">6 PM</div>
-  <div class="cal-hour-events"><div class="cal-event cal-fav cal-pre" style="border-left-color: #12173f;" data-home-abbr="LAC" data-away-abbr="PHI" data-league="nba" data-utc="1798423200000">
-  <span class="cal-league">NBA</span>
-  <span class="cal-label">PHI @ LAC</span>
+  <div class="cal-hour-events"><div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="ARIZ" data-away-abbr="UIW" data-league="mens-college-basketball" data-utc="1798509600000">
+  <span class="cal-league">NCAAM</span>
+  <span class="cal-label">UIW @ ARIZ</span>
   <span class="cal-time game-time-display">6:00 PM</span>
   
 </div>
-<div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="LAL" data-away-abbr="MEM" data-league="nba" data-utc="1798423200000">
+<div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="PHX" data-away-abbr="GS" data-league="nba" data-utc="1798509600000">
   <span class="cal-league">NBA</span>
-  <span class="cal-label">MEM @ LAL</span>
+  <span class="cal-label">GS @ PHX</span>
   <span class="cal-time game-time-display">6:00 PM</span>
   
 </div></div>
 </div><div class="cal-hour" data-hour="19">
   <div class="cal-hour-label">7 PM</div>
+  <div class="cal-hour-events"><div class="cal-event cal-pre" style="border-left-color: #93a1a1;" data-home-abbr="DEN" data-away-abbr="MIN" data-league="nba" data-utc="1798515000000">
+  <span class="cal-league">NBA</span>
+  <span class="cal-label">MIN @ DEN</span>
+  <span class="cal-time game-time-display">7:30 PM</span>
+  
+</div></div>
+</div><div class="cal-hour" data-hour="20">
+  <div class="cal-hour-label">8 PM</div>
   <div class="cal-hour-events"></div>
 </div>
 
